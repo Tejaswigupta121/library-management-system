@@ -1,0 +1,24 @@
+# ---- OS / editor noise ----
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---- Editors / IDEs ----
+.vscode/
+.idea/
+*.swp
+
+# ---- Logs & local exports ----
+*.log
+*.sql.gz
+*.csv
+!documentation/*.md
+
+# ---- MySQL Workbench local artifacts ----
+*.mwb.bak
+*.mwbx
+
+# ---- Python / Node helpers (not used in this project, just in case) ----
+__pycache__/
+node_modules/
+.venv/
